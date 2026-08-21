@@ -1,0 +1,8 @@
+- [ ] https://www.techthoughts.info/powershell-remoting/
+- [ ] https://docs.microsoft.com/en-us/windows/security/identity-protection/user-account-control/user-account-control-security-policy-settings
+- [ ] https://www.youtube.com/watch?v=E3bFMTlyBEk (roaming users)
+- [ ] https://www.youtube.com/watch?v=2w1cesS7pGY (beyond the MCSE)
+- [ ] https://www.youtube.com/watch?v=V12kdKbgo98 (powershell)
+- [ ] https://docs.microsoft.com/en-us/windows/security/identity-protection/user-account-control/how-user-account-control-works
+- [ ] https://docs.microsoft.com/it-it/learn/modules/manage-advanced-features-of-ad-ds/
+- [ ] https://theitbros.com/using-psexec-to-run-commands-remotely/

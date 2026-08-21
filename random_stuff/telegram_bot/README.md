@@ -10,9 +10,16 @@ You will receive your token
 
 Create a group, add your new bot to group.
 
-Visite this link (with YOUR token) and get your Chat ID (eg. -321321)
+type "start" in the chat group
+
+Visite this link (with **`bot+YOUR token`**) and get your Chat ID (eg. -321321)
 
 https://api.telegram.org/bot6666666:XXXXXXXXXXXXXXXXX/getUpdates
+
+pick the `Chat ID`
+
+
+
 
 ### send message
 

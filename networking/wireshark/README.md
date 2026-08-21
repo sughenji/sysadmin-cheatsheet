@@ -1,25 +1,31 @@
 # Wireshark cheat sheet
 
-- [List interfaces](#list-interfaces)
-- [Capture and ring buffer](#capture-and-ring-buffer)
-- [Capture with tshark](#capture-with-tshark)
-	- [Extract TCP connections](#extract-tcp-connections)
-	- [Extract IP traffic](#extract-ip-traffic)
-	- [Print URL and referer](#print-url-and-referer)
-- [capinfos](#capinfos)
-- [Conversation filter](#conversation-filter)
-- [Search for string](#search-for-string)
-- [Resolved address](#resolved-address)
-- [IP alias](#ip-alias)
-- [Delta time](#delta-time)
-- [Sample capture](#sample-capture)
-- [DNS queries](#dns-queries)
-- [SSL](#ssl)
-- [Hostname](#hostname)
+```table-of-contents
+```
+
+
 
 Some useful tips from Chris Greer Masterclass https://www.youtube.com/playlist?list=PLW8bTPfXNGdC5Co0VnBK1yVzAwSSphzpJ and more!
 
+## anonymize PCAP
 
+https://www.tracewrangler.com/
+
+## get only the first X bytes
+
+```powershell
+C:\Program Files\Wireshark\editcap.exe -s 78 orig.pcap destination.pcap
+```
+
+78 derives from:
+
+```
+14 = for Ethernet headers
+4 = for VLAN headers (if any)
+20 = for IP header
+20 = for TCP header
+20 = for OPTIONS
+```
 
 ## List interfaces
 
@@ -175,6 +181,10 @@ ssl.handshake.extensions_server_name
 
 Look for DHCP request or filter `nbns`
 
+## Active Directory username
+
+
+filter: `kerberos.CNameString`
 
 
 
